@@ -1,4 +1,4 @@
-# Commands | Explination | Permission
+### Commands | Explination | Permission
 
 /bank add chest | Turns on chest adding mode (click a chest to make it a bank) | Permission: bank.add  
 /bank add citizen <name> [type] | Spawns a banker of [type] where you stand (Requires Citizens) | Permission: bank.add  
@@ -50,7 +50,7 @@
 
 /bank update <player> | Update players permission slots | Permission: bank.update  
 
-### Permissions:  
+### Addition Permissions:  
 To place signs: bank.signs.place  
 To use signs: bank.open.sign  
 To use NPC/Entity: bank.open.entity  
