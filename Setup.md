@@ -23,7 +23,8 @@ Put down a sign and put [bank] on the first line and it will become a sign that 
 Converters:
 This plugin can convert information from other plugins to this one:
 
-[SPOILER="Bankcraft"]How to enable it:
+BankCraft
+How to enable it:
 1. Download the latest version
 2. Stop your server
 3. You can either remove the Bankcraft jar or leave it. But make sure you leave the Bankcraft files!
@@ -32,7 +33,9 @@ This plugin can convert information from other plugins to this one:
 6. Go to /plugins/Bank/config.yml
 7. Edit "Converters.Bankcraft.Enabled" to true
 8. Restart/Reload your server[/SPOILER]
-[SPOILER="ChestBank"]How to enable
+
+ChestBank
+How to enable
 1. Download the latest version
 2. Stop your server
 3. You can either remove the ChestBank jar or leave it. But make sure you leave the ChestBank files!
