@@ -64,6 +64,6 @@ Open Items: bank.items
 Open Exp: bank.exp  
 Open Loan: bank.loan  
 
-Slots Permissions: bank.slots.<i>  Eg: bank.slots.100 is 100 slots  
-Max Loan: bank.loan.max.<i> Eg: bank.loan.max.10.5 is $10.5 max  
-Loan Interest Rate bank.loan.interest.<i> Eg: bank.loan.interest.0.1 is 10% interest  
+> Slots Permissions: bank.slots.<i>  Eg: bank.slots.100 is 100 slots  
+> Max Loan: bank.loan.max.<i> Eg: bank.loan.max.10.5 is 0.5 max  
+> Loan Interest Rate bank.loan.interest.<i> Eg: bank.loan.interest.0.1 is 10% interest  
