@@ -1,4 +1,4 @@
-[SPOILER="Commands | Explination | Permission"]
+Commands | Explination | Permission
 /bank add chest | Turns on chest adding mode (click a chest to make it a bank) | Permission: bank.add
 /bank add citizen <name> [type] | Spawns a banker of [type] where you stand (Requires Citizens) | Permission: bank.add
 /bank add entity | Spawns a villager banker where you stand (Requires CustomEntitiesAPI)| Permission: bank.add
@@ -39,4 +39,4 @@ To use signs: bank.open.sign
 To use NPC/Entity: bank.open.entity
 To use chest: bank.open.chest
 
-Slots Permissions up to 1000: bank.slots.<i>[/SPOILER]
+Slots Permissions: bank.slots.<i>
