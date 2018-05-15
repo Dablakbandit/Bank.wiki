@@ -50,7 +50,7 @@
 
 /bank update <player> | Update players permission slots | Permission: bank.update  
 
-Permissions:  
+### Permissions:  
 To place signs: bank.signs.place  
 To use signs: bank.open.sign  
 To use NPC/Entity: bank.open.entity  
