@@ -1,4 +1,5 @@
 Commands | Explination | Permission
+
 /bank add chest | Turns on chest adding mode (click a chest to make it a bank) | Permission: bank.add
 /bank add citizen <name> [type] | Spawns a banker of [type] where you stand (Requires Citizens) | Permission: bank.add
 /bank add entity | Spawns a villager banker where you stand (Requires CustomEntitiesAPI)| Permission: bank.add
