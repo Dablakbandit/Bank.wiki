@@ -4,8 +4,9 @@ Example from language.yml
       BANK_IS_FULL: '&b[Bank] &aBank is full' # Sent when bank is full, use & for chat colors
 
 Make sure to file as UTF-8 (in notepad++ encoding menu/encode in UTF-8)
-
-
+    
+## Translations
+    
 User contributed translations of the language.yml can be found here, feel free to send your own language translations :) so I can put them on here
 
 Thanks to everyone for the translations :D
