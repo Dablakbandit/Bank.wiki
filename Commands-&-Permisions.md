@@ -48,6 +48,8 @@
 
 > /bank time | Displays times until next interest | Permission: bank.time
 
+> /bank top [offset] | Displays the top 10 with offset money holders | Permission: bank.top
+
 > /bank update <player> | Update players permission slots | Permission: bank.update  
 
 ### Addition Permissions:  
