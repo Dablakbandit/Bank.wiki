@@ -40,11 +40,11 @@
 > /bank remove chest | Turns on chest removing mode (click chest to remove) | Permission: bank.remove  
 > /bank remove citizen | Turns on citizen removing mode (click to remove) | Permission: bank.remove
 
-> /bank slots add <player> <amount> | Gives <player> <amount> of slots | Permission: bank.slots  
-> /bank slots remove <player> <amount> | Removes from <player> <amount> of slots | Permission: bank.slots  
-> /bank slots set <player> <amount> | Sets <player> slots to <amount> | Permission: bank.slots  
-> /bank slots reset <player> | Resets <player> slots | Permission bank.slots  
-> /bank slots resetall | Resets all player slots | Permission bank.slots  
+> /bank slots add <player> <amount> | Gives <player> <amount> of slots | Permission: bank.adminslots  
+> /bank slots remove <player> <amount> | Removes from <player> <amount> of slots | Permission: bank.adminslots  
+> /bank slots set <player> <amount> | Sets <player> slots to <amount> | Permission: bank.adminslots  
+> /bank slots reset <player> | Resets <player> slots | Permission bank.adminslots  
+> /bank slots resetall | Resets all player slots | Permission bank.adminslots  
 
 > /bank time | Displays times until next interest | Permission: bank.time
 
