@@ -215,6 +215,8 @@
         Minimum: 0
         # Rate of payback (0.03 is 3%, around 33 times of payback till payed off)
         Rate: 0.03
+		# Enable custom payback from users
+		Custom: false
         # Loans payback failed 
         Failed:
           # Enable loans payback failed
@@ -225,6 +227,20 @@
             - jail <name> 10m Failed to pay loan
             '3':
             - jail <name> 15m Failed to pay loan
+	   # Loan deadline
+	  Deadline:
+	    # Enable loan deadline
+		Enabled: true
+		# Deadline in real days
+		Days: 1
+		# Check every x minutes
+		Check: 5
+		# Commands to run if they go past the deadline
+		Commands:
+		- bank admin loans remove <loan_id>
+		- bank admin loans clear <uuid>
+		- tempban <uuid> 10m Failed to pay loans
+		
     
     # Logs options
     Logs:
@@ -271,3 +287,14 @@
     UTF8MB4:
       # Force UTF8MB4 (fixes some unicode problems) disable is have errors with mysql
       Forced: true
+	  
+	# Console logging options
+	Console:
+	  # Print (useful information, recommended keep set to true)
+	  Print: true
+	  # Additional info like loading times.
+	  Info: true
+	  # Print debug messages to console
+	  Debug: false
+	  # Print error to console
+	  Error: true
