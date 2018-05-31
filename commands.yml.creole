@@ -1,4 +1,4 @@
-`Bank:
+Bank:
   Command: bank
   Argument:
     Add:
@@ -170,4 +170,3 @@
       Permission: bank.update
       Info:
       - <name>
-`
