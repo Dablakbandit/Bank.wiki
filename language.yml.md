@@ -14,6 +14,6 @@ Thanks to everyone for the translations :D
 [Portuguese](http://pastebin.com/NUK2ig5U) by @[MarcoG](https://www.spigotmc.org/members/28199/)    
 [Chinese](https://pastebin.com/uwEM4JGK) by @[Pangxie](https://www.spigotmc.org/members/283027/)    
 [French](http://pastebin.com/H6K1ifyc) by @[Ziel](https://www.spigotmc.org/members/118140/)     
-[German](https://pastebin.com/UyUyxa7Y) by @[entrih](https://www.spigotmc.org/members//)    
+[German](https://pastebin.com/UyUyxa7Y) by @[enterih](https://www.spigotmc.org/members/91789/)    
 [German OLD](http://pastebin.com/y8ZL85TX) by @[X00LA](https://www.spigotmc.org/members/44983/)    
 [Spanish](https://pastebin.com/n4rWqEtA) by @[C4BR3R4](https://www.spigotmc.org/members/26779/)    
