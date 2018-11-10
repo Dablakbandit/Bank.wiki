@@ -52,7 +52,7 @@
 
 > /bank update <player> | Update players permission slots | Permission: bank.update  
 
-### Addition Permissions:  
+### Additional Permissions:  
 
 > Opening:  
 > To place signs: bank.signs.place  
