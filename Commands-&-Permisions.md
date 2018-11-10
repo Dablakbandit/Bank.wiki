@@ -1,4 +1,4 @@
-### Commands | Explination | Permission
+### Commands | Explanation | Permission
 
 > /bank add chest | Turns on chest adding mode (click a chest to make it a bank) | Permission: bank.add  
 > /bank add citizen <name> [type] | Spawns a banker of [type] where you stand (Requires Citizens) | Permission: bank.add  
