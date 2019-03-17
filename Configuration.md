@@ -47,7 +47,7 @@
       Enabled: true
       # Maximum amount of money, by default it is the maximum double in java
       Max: 1.7976931348623157E308
-      # Enable interest, doesn't work with MySQL
+      # Enable interest
       Interest_Enabled: false
       # % Gained whilst online 1.0 is 100%
       Percent_Gained_Online: 0.01
@@ -82,7 +82,7 @@
       Enabled: true
       # Maximum amount of Exp, by default it is the maximum int in java
       Max: 2.147483647E9
-      # Enable interest, doesn't work with MySQL
+      # Enable interest
       Interest_Enabled: false
       # % Gained whilst online 1.0 is 100%
       Percent_Gained_Online: 0.01
