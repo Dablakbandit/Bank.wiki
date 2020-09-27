@@ -1,4 +1,4 @@
-### Bank plugin
+### Bank Plugin
 
 Setup:
 * [Setup](https://github.com/Dablakbandit/Bank/wiki/Setup)
@@ -16,6 +16,8 @@ Configs:
 * Sounds [Default](https://github.com/Dablakbandit/Bank/wiki/config-sounds.yml)
 * Upgrade [Default](https://github.com/Dablakbandit/Bank/wiki/config-sounds.yml)
 
+Other:
+* [Placeholders](https://github.com/Dablakbandit/Bank/wiki/Placeholders)
 
 Contact:
 * [Contact](https://github.com/Dablakbandit/Bank/wiki/Contact)
