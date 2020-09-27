@@ -1,4 +1,4 @@
-This plugin saves either to SQLite or MySQL.
+This plugin saves either to SQLite or MySQL.    
 All item information like custom names, lore, enchantments, attributes and unbreakable tag's are all saved to the database. This also included any modded items.
     
 ### SQLite:
@@ -19,7 +19,9 @@ Both MySQL and SQLite will create the same table and data structure.
 * bank_uuids holds an updated list for uuid -> name and vise versa storage
 
 ### Locked/Loading
-If a player encounters the locked/loading message, this is because their account data wasn't released by another server before they loaded in. This can happen if they switch servers too fast before the previous server saves. The account will automatically unlock after 10 seconds.
+If a player encounters the locked/loading message, this is because their account data wasn't released by another server before they loaded in.    
+This can happen if they switch servers too fast before the previous server saves.    
+The account will automatically unlock after 10 seconds.
 
 ### Converting SaveType
 (Not implemented, but due soon)
