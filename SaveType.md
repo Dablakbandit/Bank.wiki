@@ -1,14 +1,30 @@
-This plugin saves either to File or MySQL. All item information like custom names, lore, enchantments, attributes and unbreakable tag's are all saved as well so no need to worry about that.
+This plugin saves either to SQLite or MySQL.
+All item information like custom names, lore, enchantments, attributes and unbreakable tag's are all saved to the database. This also included any modded items.
     
-SQLLite:
-For SQLLite it will create 3 tables in your local database bankplayers, bank_logs and uuids, bankplayers will store their info and usernames will store past usernames/uuids so that you can open players Banks when they are offline.
+### SQLite:
+1. For SQLLite it will create a **database.db** in your bank folder.
+2. Good to go.
     
-MySQL:    
-For MySQL it will create 3 tables in your MySQL database bankplayers, bank_logs and uuids, bankplayers will store their info and usernames will store past usernames/uuids so that you can open players Banks when they are offline.
-    
-The MySQL lock system works like this. A player joins a server via bungee-cord, it creates the info in the database for them and locks them in it. When the player connects to a different server via the bungee-cord, they connect to the other server before the last can save. So on the new server it will see the player in locked and wont load anything. Once the server they left finishes saving it will then unlock the player. When the player tries to open the bank it will see that it is unlocked and will then load the player and lock them. If for some reason they are locked and shouldn't be, if it has been more than 10 seconds it will automatically unlock and load the player.
+### MySQL:
+1. To use mysql change the **Bank.SaveType** in your **config.yml**
+2. Edit the **mysql.yml** with your mysql settings. (If incorrect it will switch to sqlite)
+3. If using exp/money/loan interest, make sure to set one server to be the main for each, these will handle the offline interests
+4. Good to go.
 
-Converting:    
-To convert savetype's go into the config.yml set Convert to true, make sure the mysql.yml is correct and reload/restart the server.
+### Structure:
+Both MySQL and SQLite will create the same table and data structure.
+* bank_info_type holds the unique id for each player data class
+* bank_player_info holds the players data held by the uuid and unique class id index, data is stored as json
+* bank_player_lock stores if a player is currently loaded on a server, note that if a server crashes it won't reset this.
+* bank_uuids holds an updated list for uuid -> name and vise versa storage
 
-When converting it will kick everyone and start converting, it will display in console how far through converting it is.
+### Locked/Loading
+If a player encounters the locked/loading message, this is because their account data wasn't released by another server before they loaded in. This can happen if they switch servers too fast before the previous server saves. The account will automatically unlock after 10 seconds.
+
+### Converting SaveType
+(Not implemented, but due soon)
+Follow the footsteps to convert to/from sqlite/mysql.
+1. Edit **mysql.yml** values to your database values
+2. Edit **config.yml** and set Bank.Convert to true
+3. Restart server do not reload!
+4. Server will convert, note players may not join whilst it is converting.
