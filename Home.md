@@ -1,6 +1,6 @@
 Home of the Bank wiki.
 
-This wiki provides information for use in both the **Premium** and **Lite** versions of the plugin.
+This wiki provides information for use in both the **Premium** and **Lite** versions of the plugin.    
 Use the navigation sidebar for info & setup.
 
 Links:
