@@ -1,6 +1,6 @@
 Home of the Bank wiki.
 
-For initial setup use the [Setup Page](https://github.com/Dablakbandit/Bank/wiki/Setup)
+For initial setup use the [Setup Page](https://github.com/Dablakbandit/Bank/wiki/Setup).
 
 This wiki provides information for use in both the **Premium** and **Lite** versions of the plugin.    
 Use the navigation sidebar for info & setup.
