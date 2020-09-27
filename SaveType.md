@@ -3,13 +3,13 @@ All item information like custom names, lore, enchantments, attributes and unbre
     
 ### SQLite:
 1. For SQLLite it will create a **database.db** in your bank folder.
-2. Good to go.
+2. Complete.
     
 ### MySQL:
 1. To use mysql change the **Bank.SaveType** in your **config.yml**
 2. Edit the **mysql.yml** with your mysql settings. (If incorrect it will switch to sqlite)
-3. If using exp/money/loan interest, make sure to set one server to be the main for each, these will handle the offline interests
-4. Good to go.
+3. If using exp/money/loan interest, make sure to set one server to be the main for each, these will handle the offline interests.
+4. Complete.
 
 ### Structure:
 Both MySQL and SQLite will create the same table and data structure.
