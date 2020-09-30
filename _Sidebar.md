@@ -9,6 +9,7 @@ Configs:
 * Commands [Default](https://github.com/Dablakbandit/Bank/wiki/config-commands.yml)
 * Config [Default](https://github.com/Dablakbandit/Bank/wiki/config-config.yml)
 * Inventories [Default](https://github.com/Dablakbandit/Bank/wiki/config-inventories.yml)
+* Hiscores [Default](https://github.com/Dablakbandit/Bank/wiki/config-hiscores.yml)
 * Items [Default](https://github.com/Dablakbandit/Bank/wiki/config-items.yml)
 * Language [Default](https://github.com/Dablakbandit/Bank/wiki/config-language.yml)
 * Mysql [Default](https://github.com/Dablakbandit/Bank/wiki/config-mysql.yml)
