@@ -4,7 +4,7 @@ The default hiscores.yml generated on 1.16.3
 Hiscore:
   Money:
     # Enable money highscores
-    Enabled: true
+    Enabled: false
     Cache:
       # Dont change, or set to 0 to rebuild cache from scratch
       Last: 0
