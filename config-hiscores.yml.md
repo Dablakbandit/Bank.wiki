@@ -1,6 +1,6 @@
 The default hiscores.yml generated on 1.16.3
 ```
-# Highscores config file
+# Hiscores config file
 Hiscore:
   Money:
     # Enable money highscores
@@ -11,7 +11,7 @@ Hiscore:
       # Set only 1 server to true
       Main: true
       Include:
-        # Include offline money in highscores
+        # Include offline money in hiscores
         Offline: true
       # Time in seconds to update the cache next
       Update: 1800
