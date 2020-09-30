@@ -158,6 +158,15 @@ Bank:
     Open:
       Command: open
       Permission: bank.open.command
+    Top:
+      Command: top
+      Permission: bank.top
+      Argument:
+        Money:
+          Command: money
+          Permission: bank.top.money
+          Info:
+          - <page>
     Info:
       Command: info
       Permission: bank.info
